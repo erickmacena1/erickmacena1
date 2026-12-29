@@ -7,7 +7,7 @@ Conecto APIs, sistemas legados, bancos de dados e regras de negócio. São 5 ano
 
 **Aberto a vagas remotas.**
 
-[LinkedIn](https://www.linkedin.com/in/erickmacena1) &nbsp;&nbsp; [erickmacena2@gmail.com](mailto:erickmacena2@gmail.com) &nbsp;&nbsp; [Read in English](README.md)
+[LinkedIn](https://www.linkedin.com/in/erickmacena/) &nbsp;&nbsp; [erickmacena2@gmail.com](mailto:erickmacena2@gmail.com) &nbsp;&nbsp; [Read in English](README.md)
 
 ## Caso: de 30 para menos de 5 minutos
 

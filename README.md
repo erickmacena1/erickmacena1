@@ -7,7 +7,7 @@ I connect APIs, legacy systems, databases and business rules. 5 years building w
 
 **Open to remote roles.**
 
-[LinkedIn](https://www.linkedin.com/in/erickmacena1) &nbsp;&nbsp; [erickmacena2@gmail.com](mailto:erickmacena2@gmail.com) &nbsp;&nbsp; [Leia em português](README.pt-BR.md)
+[LinkedIn](https://www.linkedin.com/in/erickmacena/) &nbsp;&nbsp; [erickmacena2@gmail.com](mailto:erickmacena2@gmail.com) &nbsp;&nbsp; [Leia em português](README.pt-BR.md)
 
 ## Case: from 30 to under 5 minutes
 
