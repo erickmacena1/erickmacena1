@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" width="720" height="180" role="img" aria-label="Erick Macena, Engenheiro de Software Full Stack">
+  <text x="4" y="86" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#f0f6fc">Erick Macena</text>
+  <text x="6" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#9198a1">Engenheiro de Software Full Stack</text>
+  <g fill="none" stroke="#3d444d" stroke-width="2">
+    <path d="M520 42 C578 42 572 90 630 90"/><path d="M520 90 H630"/><path d="M520 138 C578 138 572 90 630 90"/><path d="M630 90 H700"/>
+  </g>
+  <style>
+    .p{fill:none;stroke:#4493f8;stroke-width:3;stroke-linecap:round;stroke-dasharray:14 200;stroke-dashoffset:14;animation:in 4s linear infinite}
+    .o{animation-name:out}
+    @keyframes in{0%{stroke-dashoffset:14}45%,100%{stroke-dashoffset:-100}}
+    @keyframes out{0%,45%{stroke-dashoffset:14}75%,100%{stroke-dashoffset:-100}}
+    @media (prefers-reduced-motion:reduce){.p{display:none}}
+  </style>
+  <path class="p" pathLength="100" d="M520 42 C578 42 572 90 630 90"/>
+  <path class="p" pathLength="100" d="M520 90 H630"/>
+  <path class="p" pathLength="100" d="M520 138 C578 138 572 90 630 90"/>
+  <path class="p o" pathLength="100" d="M630 90 H700"/>
+  <g fill="none" stroke="#9198a1" stroke-width="2">
+    <circle cx="512" cy="42" r="8"/><circle cx="512" cy="90" r="8"/><circle cx="512" cy="138" r="8"/><circle cx="706" cy="90" r="8"/>
+  </g>
+  <circle cx="630" cy="90" r="13" fill="#4493f8"/>
+</svg>
